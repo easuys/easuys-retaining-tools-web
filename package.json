@@ -9,6 +9,6 @@
     "screenshots:render": "npm run build && node scripts/render_screenshots.mjs"
   },
   "devDependencies": {
-    "typescript": "^6.0.3"
+    "typescript": "^7.0.2"
   }
 }
