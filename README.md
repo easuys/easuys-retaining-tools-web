@@ -73,3 +73,5 @@ Published site assumptions:
 The one-time publication and verification procedure is recorded in
 [`docs/launch_runbook.md`](docs/launch_runbook.md). Pages, DNS, and the Worker
 must all be activated before the public URL is considered live.
+
+© EA Suys BV. Alle rechten voorbehouden. All rights reserved.
